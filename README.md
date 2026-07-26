@@ -20,6 +20,4 @@ This project demonstrates the process of cleaning and preparing the Titanic data
 - Python
 - Pandas
 - NumPy
-- Jupyter Notebook
-
-~ Areeba Tahir
+- Jupyter Notebookk
